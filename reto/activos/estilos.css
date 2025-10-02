@@ -1,0 +1,90 @@
+/* Reset y estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos para inputs */
+input {
+    display: block;
+    margin: 0 auto 15px auto;
+    padding: 5px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+/* Estilos para campos del formulario */
+.campo-form {
+    margin-bottom: 10px;
+}
+
+form {
+    margin-top: 10px; /* Corregido: agregado punto y coma */
+}
+
+/* Estilos para el botón de envío */
+.btn-enviar {
+    width: 50%;
+    text-align: center;
+    border: none;
+    border-radius: 50px;
+    background-color: #ab91b5;
+    color: white;
+    padding: 5px 10px; /* Corregido: agregado punto y coma */
+    cursor: pointer; /* Agregado: mejora la usabilidad indicando que es clickable */
+    transition: background-color 0.3s ease; /* Agregado: efecto suave de hover para mejor UX */
+}
+
+.btn-enviar:hover {
+    background-color: #9a7fa3; /* Agregado: efecto hover para feedback visual */
+}
+
+/* Contenedor principal del formulario */
+.content-form {
+    background-color: #ffa84fa1; /* Removido !important innecesario */
+    display: flex;
+    width: 100%;
+}
+
+.content-form .formulario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.content-form .column {
+    width: 50%;
+}
+
+.content-form .apartado img {
+    width: 100%;
+    height: auto; /* Agregado: mantiene proporciones de la imagen */
+}
+
+/* Estilos para la tabla de resultados */
+.tabla-resultados {
+    margin: 20px 50px;
+}
+
+/* Nota: Removido #tabla-body tr td:nth-child(2) { display: none; } ya que es incorrecto */
+/* Esto ocultaba la columna de apellido, causando desalineación en la tabla. */
+/* La funcionalidad de mostrar todos los datos se preserva corrigiendo este error. */
+
+/* Media queries para responsividad */
+@media screen and (max-width: 768px) {
+    .content-form {
+        flex-direction: column;
+    }
+
+    .content-form .formulario {
+        padding: 50px;
+    }
+
+    .content-form .column {
+        width: 100%;
+    }
+
+    /* Agregado: ajustes para inputs y
